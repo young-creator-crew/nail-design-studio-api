@@ -31,3 +31,41 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Local environment and configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+application-local*.properties
+application-local*.yml
+application-local*.yaml
+!application-local*.example.properties
+!application-local*.example.yml
+!application-local*.example.yaml
+
+# Keys, certificates and keystores
+*.key
+*.pem
+*.p8
+*.crt
+*.cer
+*.der
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.jks
+*.jceks
+*.keystore
+*.p12
+*.pfx
+*.pkcs12
+
+# Temporary files and build output outside target/ or build/
+*.tmp
+*.temp
+*.swp
+*~
+*.log
+*.class
